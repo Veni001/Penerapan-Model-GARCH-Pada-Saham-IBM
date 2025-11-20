@@ -1,2 +1,2 @@
-# Penerapan-Model-GARCH-Pada-Saham-IBM
-Project ini menerapkan model GARCH dalam memprediksi nilai saham IBM
+# Penerapan Model GARCH Pada Saham IBM
+Proyek ini menganalisis volatilitas harga saham IBM menggunakan model GARCH untuk memahami dinamika fluktuasi harga yang dipengaruhi oleh variansi masa lalu. Melalui tahapan pengumpulan data, pra-pemrosesan, dan pemodelan, diperoleh model terbaik ARMA(4,2)-GARCH(5,6) dengan nilai AIC sebesar 4.1017. Uji diagnostik menunjukkan bahwa residual model tersebar mengikuti garis lurus, menandakan distribusi normal dan model yang sudah cukup baik. Hasil ini menggambarkan bahwa GARCH efektif untuk memodelkan volatilitas saham yang bersifat dinamis dan tidak stabil.
